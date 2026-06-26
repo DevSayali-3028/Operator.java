@@ -9,7 +9,7 @@ public class callculation {
 		System.out.println(num + num1);*/   // ans =24 correct ans 
 		
 		
-	/*	
+		
 	// className var.name = new ClassName() = Syntax to create object 
 		Scanner sc = new Scanner(System.in);
 		
@@ -29,10 +29,10 @@ public class callculation {
 		
 		// System.out.println("Addition :" + num + num1);  // without (..) num+num1 ex - 12+12 = 1212  .. this id worng 
 		
-		*/
 		
 		
-		/*
+		
+	
 		//used kdhi kela jato 
 		double salary =200000.00;
 		double bonus = 3000.00;
@@ -48,10 +48,10 @@ public class callculation {
 		finalSalary = finalSalary + increment;
 		System.out.println("after increment salary :"+finalSalary);
 		
-*/
+
 		
 		
-	/*	
+
 		Scanner sc = new Scanner(System.in);
 		System.out.println("enter any num...");
 		int num = sc.nextInt();
